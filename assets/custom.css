@@ -1,0 +1,72 @@
+/* assets/custom.css */
+body {
+    background-color: #0b0c10; /* Fondo casi negro */
+    color: #c5c6c7;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+}
+
+h1, h2, h3, h4, h5 {
+    color: #66fcf1; /* Azul Neón */
+    font-weight: 300;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* Estilos para los Tabs */
+.custom-tabs {
+    margin-bottom: 20px;
+    border-bottom: 1px solid #1f2833;
+}
+
+.custom-tab {
+    background-color: #1f2833 !important;
+    color: #c5c6c7 !important;
+    border: none !important;
+    border-radius: 5px 5px 0 0;
+    padding: 15px !important;
+    font-weight: bold;
+}
+
+.custom-tab--selected {
+    background-color: #0b0c10 !important;
+    color: #66fcf1 !important; /* Texto Neón activo */
+    border-top: 3px solid #66fcf1 !important;
+    border-bottom: none !important;
+}
+
+/* Contenedores de tarjetas */
+.card {
+    background-color: #1f2833;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    border: 1px solid #45a29e; /* Borde sutil verdoso/azul */
+}
+
+/* Dropdowns y Sliders (Forzando estilo oscuro en componentes React complejos) */
+.Select-control {
+    background-color: #0b0c10 !important;
+    border: 1px solid #45a29e !important;
+    color: white !important;
+}
+.Select-menu-outer {
+    background-color: #1f2833 !important;
+    color: white !important;
+}
+.Select-value-label {
+    color: white !important;
+}
+
+/* Métricas */
+.metric-value {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #66fcf1;
+}
+.metric-label {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    color: #aaa;
+}
